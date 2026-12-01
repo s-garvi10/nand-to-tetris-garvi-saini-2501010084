@@ -1,0 +1,9 @@
+CHIP Xor {
+    IN a, b;
+    OUT out;
+    PARTS:
+    Or(a=a, b=b, out=orAB);
+    And(a=a, b=b, out=andAB);
+    Not(in=andAB, out=notAnd);
+    And(a=orAB, b=notAnd, out=out);
+}
