@@ -1,6 +1,0 @@
-CHIP DRegister {
-    IN in[16], load;
-    OUT out[16];
-    PARTS:
-    Register(in=in, load=load, out=out);
-}
